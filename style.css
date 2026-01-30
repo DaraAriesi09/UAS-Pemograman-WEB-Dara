@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #eef4ff, #fdfefe);
+}
+
+.wrapper {
+    width: 95%;
+    margin: 20px auto;
+    background: #eaf2ff;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.header {
+    background: #e3edff;
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: #2b4c7e;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 20%;
+    background: #edf4ff;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.sidebar h3 {
+    color: #2b4c7e;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    background: white;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.main {
+    width: 60%;
+    background: #edf4ff;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.gambar {
+    width: 250px;
+    margin: 15px 0;
+}
+
+.footer {
+    margin-top: 20px;
+    text-align: center;
+    color: #2b4c7e;
+}
+
+/* === LINK SIDEBAR BISA DIKLIK === */
+.sidebar a {
+    text-decoration: none;
+    color: #2b4c7e;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.sidebar li:hover {
+    background: #dbe9ff;
+    cursor: pointer;
+}
